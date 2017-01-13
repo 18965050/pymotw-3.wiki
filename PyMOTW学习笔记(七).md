@@ -98,7 +98,7 @@ READ    : last (tsal)
 ```
 
 #### 重构对象时的问题
-当使用pickle模块还原对象时, 要求对象说对应的类存在, 否则pickle不能重构此对象. 
+当使用pickle模块还原对象时, 要求对象所对应的类存在, 否则pickle不能重构此对象. 
 
 #### unpick对象
 不是所有的对象都能pickle. socket, 文件句柄, 数据库连接, 或是其他有状态的对象都不能pickle. 对象中不能pickle的属性可通过定义`__getstat()__`和`__setstate()__`来返回pickle对象的状态. 

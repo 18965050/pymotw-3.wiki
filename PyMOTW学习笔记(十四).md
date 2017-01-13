@@ -7,6 +7,7 @@ gettext模块是对i18n的支持. 使用的话一般分为以下步骤
 - 用翻译软件去翻译字符串. 比如Poedit, 并以一定的目录和文件名称方式保存. 比如
 ![gettext-i18n-fileformat](attachment/img/14/gettext-i18n-fileformat.png) 
 - 给你程序加上gettext代码
+
 	```python
 	import gettext
 	es = gettext.translation('guess', localedir='locale', languages=['es'])

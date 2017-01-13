@@ -83,7 +83,7 @@ def group_by_length(words):
 上述例子中通过编写两个doctest, 并判断结果是否相同来解决这个问题. 
 
 #### Traceback
-traceback是doctest对另一种不确定输出做的妥协处理, 这个适用在异常抛出的情况. 由于异常抛出打印的堆栈信息随着文件系统或位置不同而不同. 因此doctest在碰到包含`Traceback (most recent call last):`或`Traceback (innermost last):`行的时候回忽略掉后面的异常堆栈信息
+traceback是doctest对另一种不确定输出做的妥协处理, 这个适用在异常抛出的情况. 由于异常抛出打印的堆栈信息随着文件系统或位置不同而不同. 因此doctest在碰到包含`Traceback (most recent call last):`或`Traceback (innermost last):`行的时候会忽略掉后面的异常堆栈信息
 ```python
 def this_raises():
     """This function always raises an exception.

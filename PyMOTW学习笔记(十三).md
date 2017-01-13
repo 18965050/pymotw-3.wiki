@@ -211,7 +211,7 @@ optional arguments:
 #### 参数分组
 默认情况下, argparse支持两个参数分组:
 - 可选的选项参数
-- 比输的位置参数
+- 必输的位置参数
 
 ```python
 import argparse
@@ -348,6 +348,7 @@ ry
 
 #### 可变长度的参数列表
 argparse的参数还支持可变长度的参数
+
 ![variable-argument-flags](attachment/img/13/variable-argument-flags.png)
 
 ```python

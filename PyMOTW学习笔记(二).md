@@ -283,7 +283,7 @@ m2 after: ChainMap({'c': 'E'}, {'a': 'A', 'c': 'C'}, {'b': 'B', 'c': 'D'})
 ```
 
 ### Counter - 计算hash对象
-Counter可用于计算相同值的个数. 类似于其他算法或语言中的bag或multiset数据结构. 
+Counter可用于计算相同值的个数. 类似于其他算法或语言中的bag或multiset数据结构. Counter直接继承自dict 
 
 #### 初始化
 Counter接受三种方式的初始化
@@ -704,7 +704,7 @@ c C
 ```
 
 ### 等价性
-dict依据其元素及排序来确认两个dict的等价性, OrderedDict同一如此. 
+dict依据其元素及排序来确认两个dict的等价性, OrderedDict同样如此. 
 ```python
 import collections
 
@@ -833,7 +833,7 @@ Iterator:
 [(0, 0), (1, 1), (2, 2), (3, 0), (4, 1), (5, 2)]
 ```
 
-array提供了`tobytes()`和`frombytes()`方法用于byte和str(注意, 部署unicode str)之间的转换
+array提供了`tobytes()`和`frombytes()`方法用于byte和str(注意, 不是unicode str)之间的转换
 ```python
 import array
 import binascii

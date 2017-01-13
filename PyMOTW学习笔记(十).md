@@ -98,16 +98,17 @@ subprocess模块的`run()`,`call()`,`check_call()`和`check_output`等方法均�
 	```
 
 如果要向子进程写入数据, 设置stdin为PIPE
-	```python
-	import subprocess
-	
-	print('write:')
-	proc = subprocess.Popen(
-	    ['cat', '-'],
-	    stdin=subprocess.PIPE,
-	)
-	proc.communicate('stdin: to stdin\n'.encode('utf-8'))
-	```
+
+```python
+import subprocess
+
+print('write:')
+proc = subprocess.Popen(
+    ['cat', '-'],
+    stdin=subprocess.PIPE,
+)
+proc.communicate('stdin: to stdin\n'.encode('utf-8'))
+```
 
 - 和子进程双向通信:
 	```python

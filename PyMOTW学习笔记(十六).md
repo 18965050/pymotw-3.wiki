@@ -99,7 +99,7 @@ Meaning: Disabled by command-line option
 
 #### 路径配置文件
 路径配置文件指的是.pth文件.文件遵循的配置规则为:
-- 绝对火相对路径
+- 绝对或相对路径
 - 一条python可自行的语句,语句要以import语句开头
 - 空白行, 这个会忽略
 - 以井号(#)开头的表示注释
